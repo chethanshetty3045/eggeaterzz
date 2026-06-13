@@ -1,0 +1,6 @@
+{
+  "name": "Egg Eaterzzzz",
+  "description": "Complete farm-fresh egg online ordering web application supplied by Shetty's Farm with native Desi gold country and rare Kadaknath black eggs. Cash on delivery shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

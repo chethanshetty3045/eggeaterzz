@@ -1,0 +1,142 @@
+[
+  {
+    "id": "kadaknath-6",
+    "name": "Kadaknath Black Pack",
+    "eggs": 6,
+    "price": 120,
+    "mrp": 160,
+    "image": "kadaknath.jpg",
+    "type": "kadaknath",
+    "desc": "Rare, nutrient-dense black eggs from native Kadaknath hens.",
+    "longDesc": "Sourced from the legendary black-feathered Kadaknath chicken, these eggs are famous for their high protein, low cholesterol, and distinct rich taste. The hens are raised free-range at Shetty's Farm, feeding on natural forage.",
+    "healthBenefits": [
+      "Extremely rich in protein & amino acids",
+      "Low in fat & cholesterol compared to regular eggs",
+      "High in iron, vitamins B1, B2, B6, B12 and E"
+    ],
+    "nutrition": [
+      "Energy: 140 kcal",
+      "Protein: 14.5g (per 100g)",
+      "Fat: 7.2g",
+      "Iron: 2.1mg"
+    ],
+    "benefits": [
+      "Boosts immunity",
+      "Excellent dietary choice for diabetic patients",
+      "Aids in recovering from chronic illnesses"
+    ],
+    "bestFor": [
+      "Athletes & fitness trainers",
+      "Immunity boosting diets",
+      "Traditional gourmet curing recipes"
+    ],
+    "shelfLife": "21 days under refrigeration",
+    "henType": "Native Kadaknath (Pure Black)",
+    "rating": 4.9
+  },
+  {
+    "id": "desi-6",
+    "name": "Desi Golden — Starter",
+    "eggs": 6,
+    "price": 90,
+    "mrp": 115,
+    "image": "desi-eggs-6.jpg",
+    "type": "desi",
+    "desc": "Freshly gathered nutrient-rich daily country eggs, starter pack.",
+    "longDesc": "Classic country-style eggs gathered fresh every morning at Shetty's Farm. Laid by freely roaming native desi hens, these eggs feature rich golden yolks and a thick white that holds up beautifully in any recipe.",
+    "healthBenefits": [
+      "Loaded with natural Omega-3 fatty acids",
+      "Good source of fat-soluble vitamins A, D, and E",
+      "Rich in choline for brain development"
+    ],
+    "nutrition": [
+      "Energy: 143 kcal",
+      "Protein: 12.6g (per 100g)",
+      "Fat: 9.5g",
+      "Calcium: 50mg"
+    ],
+    "benefits": [
+      "Supports healthy eyesight",
+      "Enhances cognitive health and memory",
+      "Stronger bones & muscles"
+    ],
+    "bestFor": [
+      "Half-fry & boiled breakfast eggs",
+      "Baking rustic country cakes",
+      "Daily family nutrition"
+    ],
+    "shelfLife": "25 days under refrigeration",
+    "henType": "Free-Range Desi Country Hen",
+    "rating": 4.8
+  },
+  {
+    "id": "desi-12",
+    "name": "Desi Golden — Dozen",
+    "eggs": 12,
+    "price": 175,
+    "mrp": 230,
+    "image": "desi-eggs-12.jpg",
+    "type": "desi",
+    "desc": "Perfect dozen of fresh golden-yolk native country eggs.",
+    "longDesc": "Ensure your kitchen never runs out of native daily goodness. Generous golden country eggs loaded with high-quality protein and Omega-3, gathered fresh from Shetty's Farm pastures.",
+    "healthBenefits": [
+      "Premium source of highly bioavailable protein",
+      "Natural lutein and zeaxanthin for eye health",
+      "No added hormones or routine antibiotics"
+    ],
+    "nutrition": [
+      "Energy: 143 kcal",
+      "Protein: 12.6g (per 100g)",
+      "Fat: 9.5g",
+      "Calcium: 50mg"
+    ],
+    "benefits": [
+      "Complete protein source for cell repair",
+      "Promotes skin and hair health",
+      "Supports active growing children"
+    ],
+    "bestFor": [
+      "Rich eggy breakfasts",
+      "Egg curry & traditional biryanis",
+      "Fitness enthusiasts and families"
+    ],
+    "shelfLife": "25 days under refrigeration",
+    "henType": "Free-Range Desi Country Hen",
+    "rating": 4.85
+  },
+  {
+    "id": "desi-30",
+    "name": "Desi Family Tray (Best Value)",
+    "eggs": 30,
+    "price": 430,
+    "mrp": 550,
+    "image": "desi-eggs-30.jpg",
+    "type": "desi",
+    "desc": "Bulk family tray of 30 farm-fresh country eggs. Maximum savings!",
+    "longDesc": "Sustain your egg-loving household with our most economical choice. 30 freshly harvested, high-protein native golden-yolk eggs delivered in a protective eco-friendly pulp tray.",
+    "healthBenefits": [
+      "Unmatched source of fresh daily nutrition for all ages",
+      "Helps improve good HDL cholesterol levels",
+      "High trace mineral content (Selenium, Zinc)"
+    ],
+    "nutrition": [
+      "Energy: 143 kcal",
+      "Protein: 12.6g (per 100g)",
+      "Fat: 9.5g",
+      "Selenium: 30mcg"
+    ],
+    "benefits": [
+      "Maximum value with best price per egg",
+      "Sustainable tray packing reduces plastic waste",
+      "Ensures continuous daily healthy breakfast supply"
+    ],
+    "bestFor": [
+      "Egg-loving households",
+      "Weekly meal preppers",
+      "Healthy active families"
+    ],
+    "shelfLife": "25 days under refrigeration",
+    "henType": "Free-Range Desi Country Hen",
+    "rating": 4.95
+  }
+]
